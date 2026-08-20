@@ -1,0 +1,34 @@
+
+<p><i>Seja bem vindo, preencha o <b>formulário</b> abaixo para:</i></p>
+<ul>
+  <li>duvidas</li>
+  <li>sugestões</li>
+  <li>criticas</li>
+  <li>orçamentos</li>
+</ul>
+<p>Caso queira ver nossos produtos, clique <a href="#">aqui</a></p>
+<form >
+Nome: <input type="text" id="txtNome"
+placeholder="digite seu nome" required><br>
+
+email: <input type="email" id="txtEmail" 
+placeholder="digite seu email" required><br>
+telefone: <input type="text" id="telefone" 
+pattern="[0-9]{4,5}-[0-9]{4}" 
+placeholder="digite seu telefone" required><br>
+assunto: <select>
+  <option>duvidas</option>
+  <option>sugestões</option>
+  <option>criticas</option>
+  <option>orçamentos</option>
+</select><br>
+Deseja receber uma copia deste e-mail:
+<input type="radio" name="copia" value="sim"> Sim
+<input type="radio" name="copia" value="nao"> Não<br>
+mensagem: <br>
+ <textarea id="msg" rows="5" cols="30" placeholder="digite sua mensagem"></textarea><br>
+
+
+<button>Enviar</button>
+
+</form>
